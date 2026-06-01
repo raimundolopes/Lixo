@@ -1,0 +1,17 @@
+127.0.0.1 - - [27/May/2026:17:26:07 -0300] "GET / HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:26:18 -0300] "GET /financeiro/ HTTP/1.1" 404 778
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:26:30 -0300] "GET /financeiro/index.jsf HTTP/1.1" 404 787
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:27:26 -0300] "GET /financeiro/index.jsf HTTP/1.1" 404 787
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:27:46 -0300] "GET /financeiro/index.xhtml HTTP/1.1" 404 789
+127.0.0.1 - - [27/May/2026:17:29:43 -0300] "GET / HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:29:44 -0300] "GET /financeiro/index.jsf HTTP/1.1" 404 787
+127.0.0.1 - - [27/May/2026:17:31:22 -0300] "GET / HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:31:22 -0300] "GET /financeiro/index.jsf HTTP/1.1" 404 787
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:32:52 -0300] "GET /financeiro/index.jsf HTTP/1.1" 404 787
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:33:03 -0300] "GET /financeiro/index.jsf HTTP/1.1" 404 787
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:46:03 -0300] "GET /financeiro/publico/usuariosucesso.jsf HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:47:13 -0300] "GET /financeiro/home.jsf HTTP/1.1" 404 786
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:49:49 -0300] "GET /financeiro/index.jsf HTTP/1.1" 404 787
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:50:00 -0300] "GET /financeiro/financeiro/index.jsf HTTP/1.1" 404 802
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:50:19 -0300] "GET /index.jsf HTTP/1.1" 404 772
+0:0:0:0:0:0:0:1 - - [27/May/2026:17:55:47 -0300] "GET /financeiro/index.jsf HTTP/1.1" 404 787

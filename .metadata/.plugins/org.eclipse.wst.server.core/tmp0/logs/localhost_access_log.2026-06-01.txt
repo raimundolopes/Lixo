@@ -1,0 +1,7 @@
+127.0.0.1 - - [01/Jun/2026:14:30:12 -0300] "GET / HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [01/Jun/2026:14:30:14 -0300] "GET /financeiro/index.jsf HTTP/1.1" 200 830
+0:0:0:0:0:0:0:1 - - [01/Jun/2026:14:30:14 -0300] "GET /financeiro/javax.faces.resource/jsf.js.jsf?ln=javax.faces&stage=Development HTTP/1.1" 200 146748
+0:0:0:0:0:0:0:1 - - [01/Jun/2026:15:51:32 -0300] "POST /financeiro/index.jsf;jsessionid=AAD3BBFD6DD94FCBE94C08ADF95740DE HTTP/1.1" 500 16490
+0:0:0:0:0:0:0:1 - - [01/Jun/2026:15:51:54 -0300] "GET /financeiro/index.jsf HTTP/1.1" 200 785
+0:0:0:0:0:0:0:1 - - [01/Jun/2026:15:51:54 -0300] "GET /financeiro/javax.faces.resource/jsf.js.jsf?ln=javax.faces&stage=Development HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [01/Jun/2026:15:51:56 -0300] "POST /financeiro/index.jsf HTTP/1.1" 200 2264
